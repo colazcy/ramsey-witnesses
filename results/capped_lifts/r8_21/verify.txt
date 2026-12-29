@@ -1,0 +1,7 @@
+order=1716 edges=545650 graph6=OK blocks=81 extra_vertices=15
+chain_alpha = 0 7 8 9 10 10 11 12 13 14 15 16 17 18 19 20
+quotient_alpha=15 quotient_nodes_searched=2617239 extra_alpha=8 alpha_upper=20
+independent_set = 75 159 180 327 390 537 579 600 684 705 726 852 957 1050 1056 1059 1062 1345 1348 1354
+red_pivots=82 red_nodes_searched=9294745
+clique = 0 45 61 150 154 178 33
+PASS omega(G)=7 omega(complement)=20 R(8,21) >= 1717

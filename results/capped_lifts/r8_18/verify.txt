@@ -1,0 +1,7 @@
+order=1272 edges=313893 graph6=OK blocks=60 extra_vertices=12
+chain_alpha = 0 7 8 9 10 10 11 12 13 14 15 16 17
+quotient_alpha=12 quotient_nodes_searched=101213 extra_alpha=6 alpha_upper=17
+independent_set = 117 222 306 432 537 558 600 621 684 831 966 972 975 978 988 991 997
+red_pivots=61 red_nodes_searched=3317206
+clique = 0 45 61 598 1260 2 1
+PASS omega(G)=7 omega(complement)=17 R(8,18) >= 1273

@@ -1,0 +1,15 @@
+Public release contents
+
+Included
+- five r8_t Ramsey graph certificates for t = 16, 17, 18, 20, 21
+- graph6 and matrix encodings
+- construction recipes and verification logs
+- independent C++ and Python checkers
+- a self-contained reproduction script
+
+Excluded
+- course paper and PDF
+- personal identifiers and student number
+- handoff notes and local filesystem paths
+- Lean project and dependencies
+- caches, compiled binaries, and search scratch space

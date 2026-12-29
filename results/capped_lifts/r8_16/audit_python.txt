@@ -1,0 +1,3 @@
+blue=PASS quotient_nodes=12640 chain_best=[0, 7, 8, 9, 10, 10, 11, 12, 13, 14, 15] alpha_upper=15 omega(complement)=15
+red=PASS pivots=47 nodes=1611310 omega(G)=7
+PASS independent verifier order=976 R(8,16) >= 977

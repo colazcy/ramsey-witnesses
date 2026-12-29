@@ -1,0 +1,7 @@
+order=976 edges=191357 graph6=OK blocks=46 extra_vertices=10
+chain_alpha = 0 7 8 9 10 10 11 12 13 14 15
+quotient_alpha=10 quotient_nodes_searched=9562 extra_alpha=5 alpha_upper=15
+independent_set = 12 54 138 222 327 348 369 579 588 594 597 600 736 739 745
+red_pivots=47 red_nodes_searched=1219669
+clique = 0 87 234 250 409 91 75
+PASS omega(G)=7 omega(complement)=15 R(8,16) >= 977
