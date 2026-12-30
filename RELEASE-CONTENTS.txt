@@ -1,15 +1,15 @@
-Public release contents
+Ramsey Witnesses v2.0.0
 
-Included
-- five r8_t Ramsey graph certificates for t = 16, 17, 18, 20, 21
-- graph6 and matrix encodings
-- construction recipes and verification logs
-- independent C++ and Python checkers
-- a self-contained reproduction script
+results/capped_lifts/   Five graph6 records, matrices, recipes and search logs
+tools/                  Graph generator, independent checkers and file comparison
+docs/                   English proof note, PDF and Typst source
+lean/                   Standalone Lean 4 project and its own copy of all 15 inputs
+lean/SHA256SUMS         Checksums of the other 99 files in the Lean distribution
+lean/verification.log   Compilation, axiom audit, negative tests and kernel replay
+lean/ProofNotes.pdf     Chinese proof note
+lean/PROVENANCE.md      Seed graphs, modifications, attribution and scope
+lean/SEED_LICENSE       Apache 2.0 terms supplied with the seed material
+lean/SMALL_RAMSEY_LICENSE  MIT terms supplied with the adapted foundations
 
-Excluded
-- course paper and PDF
-- personal identifiers and student number
-- handoff notes and local filesystem paths
-- Lean project and dependencies
-- caches, compiled binaries, and search scratch space
+The Lean and Mathlib installations, caches and compiled objects are external.
+See README.md for the commands to check the graph files and replay the proofs.

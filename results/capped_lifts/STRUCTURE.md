@@ -30,12 +30,13 @@ new vertices, the possible labels in the old blocks are bounded by an exact
 finite dynamic program over the 21 labels.  For ten old quotient points the
 bound is 15.  The explicit 15-set is printed by the checker.
 
-For the red proof, translate the labels within the first occupied old block
-so that its first label is zero.  This is an automorphism of the block rule.
+For the red proof, translate the labels in **all** old blocks by the same
+amount so that a chosen label in the first occupied old block becomes zero.
+This simultaneous translation fixes the new vertices and preserves all edges.
 The checker enumerates every resulting neighbourhood and performs an exact
 branch-and-bound search for a 7-clique.  It also checks a clique entirely in
 the new-vertex part.  The search returns no 8-clique.  The orbit reduction is
 proved by checking the label translation entry by entry before the search.
 
-This gives a concise finite certificate rather than trusting the source
-graph's claimed clique number.
+The checks establish both graph parameters directly. The corresponding Lean
+proof is [r8_16_certificate](../../lean/FullMatrix.lean).

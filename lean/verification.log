@@ -1,0 +1,454 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Proof and graph inputs SHA256  19a8ad96cc76d47a4db0063f992763bdec34bb96c258b2b137b8f715533208b4
+Comparing graphs, matrices, recipes and Lean data
+r8_16: order=976 edges=191357 pairs=475800
+r8_17: order=1103 edges=243626 pairs=607753
+r8_18: order=1272 edges=313893 pairs=808356
+r8_20: order=1547 edges=452599 pairs=1195831
+r8_21: order=1716 edges=545650 pairs=1471470
+Checked 5 graphs, 4559210 unordered vertex pairs
+  OK  0.24 s
+Reconstructing ordered patterns
+  P01  (0, 3, 6, 9, 0, 12, 3, 6)  forced edges=11
+  P02  (0, 3, 6, 9, 12, 3, 15, 6)  forced edges=10
+  P03  (0, 3, 6, 9, 15, 0, 6, 12)  forced edges=10
+  P04  (0, 3, 6, 9, 15, 0, 12, 6)  forced edges=11
+  P05  (0, 3, 6, 12, 18, 3, 6, 9)  forced edges=10
+  P06  (0, 3, 6, 18, 9, 0, 3, 6)  forced edges=12
+  P07  (0, 3, 9, 15, 0, 12, 3, 6)  forced edges=11
+  P08  (0, 3, 15, 0, 6, 12, 3, 6)  forced edges=10
+  P09  (0, 3, 15, 6, 0, 12, 3, 6)  forced edges=11
+  P10  (0, 3, 15, 6, 12, 18, 3, 6)  forced edges=11
+  P11  (0, 3, 15, 6, 18, 0, 3, 6)  forced edges=11
+  P12  (0, 9, 12, 3, 15, 0, 6, 12)  forced edges=11
+36 normalized words, 12 ordered patterns
+  OK  0.03 s
+Reconstructing chain certificates
+chain: 62 states, 1526 transitions
+  OK  0.32 s
+Reconstructing quotient certificates
+q16: n=56 image=46 k=11 instructions=3276 chunks=5 lemmas=9
+q17: n=63 image=52 k=12 instructions=7268 chunks=11 lemmas=21
+q18: n=72 image=60 k=13 instructions=18740 chunks=29 lemmas=57
+q20: n=87 image=73 k=15 instructions=82889 chunks=128 lemmas=255
+q21: n=96 image=81 k=16 instructions=213360 chunks=331 lemmas=676
+  OK  0.45 s
+[01/66] Capped.ChainData
+  OK  0.30 s
+[02/66] Capped.Foundation
+  OK  0.54 s
+[03/66] Capped.Graph6Chars
+  OK  0.12 s
+[04/66] Capped.Graph
+  OK  0.71 s
+[05/66] Capped.Options
+  OK  4.66 s
+[06/66] Capped.QuotientData
+  OK  0.47 s
+[07/66] Capped.Graph6
+  OK  0.71 s
+[08/66] Capped.Graph6Check
+  OK  0.25 s
+[09/66] Capped.Recipes
+  OK  0.47 s
+[10/66] Capped.Chain
+  OK  23.01 s
+[11/66] Capped.MaskFinset
+  OK  0.49 s
+[12/66] Capped.OptionLemmas
+  OK  0.61 s
+[13/66] Capped.Search
+  OK  0.54 s
+[14/66] Capped.Graph6Unique
+  OK  0.60 s
+[15/66] Capped.Decode
+  OK  0.76 s
+[16/66] Capped.MatrixData
+  OK  1.99 s
+[17/66] Capped.RecipeFiles
+  OK  20.44 s
+[18/66] Capped.RedDefs
+  OK  0.42 s
+[19/66] Capped.OptionCount
+  OK  0.57 s
+[20/66] Capped.Q16
+  OK  0.87 s
+[21/66] Capped.Q17
+  OK  1.24 s
+[22/66] Capped.Q18
+  OK  2.18 s
+[23/66] Capped.Q20
+  OK  6.68 s
+[24/66] Capped.Q21
+  OK  17.03 s
+[25/66] Capped.MatrixRows
+  OK  0.85 s
+[26/66] Capped.Quotient
+  OK  2.15 s
+[27/66] Capped.Edges
+  OK  2.74 s
+[28/66] Capped.File16
+  OK  2.93 s
+[29/66] Capped.File17
+  OK  3.46 s
+[30/66] Capped.File18
+  OK  4.54 s
+[31/66] Capped.File20
+  OK  6.69 s
+[32/66] Capped.File21
+  OK  8.83 s
+[33/66] Capped.RedBase
+  OK  3.41 s
+[34/66] Capped.RedBlocks
+  OK  2.98 s
+[35/66] Capped.RedLabels
+  OK  6.71 s
+[36/66] Capped.Matrix
+  OK  8.43 s
+[37/66] Capped.Projection
+  OK  0.62 s
+[38/66] Capped.RedReduce
+  OK  0.62 s
+[39/66] Capped.RedPatterns
+  OK  80.31 s
+[40/66] Capped.BlockExtraction
+  OK  0.49 s
+[41/66] Capped.ExtraBounds
+  OK  0.50 s
+[42/66] Capped.RedIff
+  OK  0.81 s
+[43/66] Capped.ChainExtraction
+  OK  0.82 s
+[44/66] Capped.Words
+  OK  8.31 s
+[45/66] Capped.Blue
+  OK  0.48 s
+[46/66] Capped.Independence
+  OK  0.80 s
+[47/66] Capped.Five
+  OK  0.47 s
+[48/66] Capped.Short
+  OK  2.03 s
+[49/66] Capped.Exact
+  OK  1.61 s
+[50/66] Capped.Criterion
+  OK  0.51 s
+[51/66] Capped.Files
+  OK  0.43 s
+[52/66] Capped.BaseCases
+  OK  0.42 s
+[53/66] Capped.Rules
+  OK  0.81 s
+[54/66] Capped.Paper
+  OK  0.64 s
+[55/66] Capped
+  OK  0.41 s
+Auditing statements and axioms in Audit.lean
+CappedKernelFive.all_five :
+  977 ≤ ramsey 8 16 ∧ 1104 ≤ ramsey 8 17 ∧ 1273 ≤ ramsey 8 18 ∧ 1548 ≤ ramsey 8 20 ∧ 1717 ≤ ramsey 8 21
+CappedKernelChain.sharp (m : ℕ) :
+  (∀ (f score : ℕ), Capped21.Chain m f score → score ≤ CappedKernelChain.value m) ∧
+    ∃ f, Capped21.Chain m f (CappedKernelChain.value m)
+CappedTheory.criterion (r : CappedSemantic.Recipe) (hc : CappedKernelRed.CentresIndependent r) :
+  (CappedRowsBridge.semanticGraphFin r).CliqueFree 8 ∧ (CappedRowsBridge.semanticGraphFin r)ᶜ.CliqueFree r.t ↔
+    10 ≤ CappedSemantic.z r ∧
+      CappedKernelRed.TriangleFree r ∧
+        CappedKernelRed.NoPatterns r ∧ (Witness.rowGraph r.b r.baseRows).indepNum = CappedSemantic.z r
+CappedTheory.independence_of_maximum (r : CappedSemantic.Recipe) (hc : CappedKernelRed.CentresIndependent r)
+  (ha : (Witness.rowGraph r.b r.baseRows).indepNum = CappedSemantic.z r) :
+  (CappedRowsBridge.semanticGraphFin r).indepNum = CappedSemantic.z r + if 10 ≤ CappedSemantic.z r then 5 else 6
+CappedPaper.Rules {b z : ℕ} (B : SimpleGraph (Fin b)) (c : Fin z → Fin b) (G : SimpleGraph (Fin (21 * b + z))) : Prop
+CappedPaper.criterion {b z : ℕ} {B : SimpleGraph (Fin b)} {c : Fin z → Fin b} {G : SimpleGraph (Fin (21 * b + z))}
+  (hz : 0 < z) (hc : Function.Injective c) (hi : B.IsIndepSet (Set.range c)) (g : CappedPaper.Rules B c G) :
+  G.cliqueNum < 8 ∧ G.indepNum < z + 6 ↔ 10 ≤ z ∧ B.CliqueFree 3 ∧ CappedPaper.Avoids B ∧ B.indepNum = z
+CappedPaper.lower_bound {b z : ℕ} {B : SimpleGraph (Fin b)} {c : Fin z → Fin b} (hc : Function.Injective c)
+  (hi : B.IsIndepSet (Set.range c)) (hz : 10 ≤ z) (ht : B.CliqueFree 3) (hp : CappedPaper.Avoids B)
+  (ha : B.indepNum = z) : 21 * b + z + 1 ≤ ramsey 8 (z + 6)
+CappedKernelRed.normalized_word_counts :
+  {x | CappedKernelRed.NormalizedWord x}.ncard = 36 ∧
+    CappedKernelRed.forcedMask '' {x | CappedKernelRed.NormalizedWord x} = ↑CappedKernelRed.patterns.toFinset ∧
+      CappedKernelRed.patterns.toFinset.card = 12 ∧
+        ∀ p ∈ CappedKernelRed.patterns,
+          {x | CappedKernelRed.NormalizedWord x ∧ CappedKernelRed.forcedMask x = p}.ncard = 3
+Capped21.independent_block_count : {S | ∀ x ∈ S, ∀ y ∈ S, CappedSemantic.unitAdj ↑x ↑y = false}.card = 410
+'CappedPaper.within_spec' does not depend on any axioms
+'CappedPaper.between_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedPaper.matching_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedPaper.from_recipe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedPaper.Rules.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedPaper.exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedPaper.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedPaper.independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedPaper.independence_of_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedPaper.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelRed.normalized_word_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelRed.forcedMask_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capped21.option_masks_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capped21.independent_block_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capped21.independent_block_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelChain.table_size' depends on axioms: [propext]
+'CappedTheory.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedTheory.five_from_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedTheory.lower_of_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedTheory.red_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedTheory.blue_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedTheory.independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedTheory.independence_of_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedTheory.quotient_alpha_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedTheory.small_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelRed.red_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedTheory.r8_16_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedTheory.r8_17_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedTheory.r8_18_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedTheory.r8_20_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedTheory.r8_21_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.all_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelChain.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelSearch.run_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelSearch.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelMatrix.checkRows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelRed.red_of_singletons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelRed.noSingletons_of_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedChainExtraction.chainCertificate_of_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capped21.options_complete_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedGraph6.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedGraph6.encode_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.FileWitness.properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.edgeFinset_card_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_16_file_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_17_file_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_18_file_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_20_file_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_21_file_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+CappedKernelFive.r8_16_witness :
+  (Witness.rowGraph 976 CappedMatrixData.rows_r8_16).CliqueFree 8 ∧
+    (Witness.rowGraph 976 CappedMatrixData.rows_r8_16)ᶜ.CliqueFree 16
+CappedKernelFive.r8_16_exact :
+  (Witness.rowGraph 976 CappedMatrixData.rows_r8_16).cliqueNum = 7 ∧
+    (Witness.rowGraph 976 CappedMatrixData.rows_r8_16).indepNum = 15
+CappedKernelFive.r8_16_lower : 976 < ramsey 8 16
+'CappedKernelMatrix.r8_16_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelQ16.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelRed.r8_16_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelBlue.r8_16_blue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_16_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_16_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_16_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_16_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedRecipeFiles.r8_16_recipe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.q16_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+CappedKernelFive.r8_17_witness :
+  (Witness.rowGraph 1103 CappedMatrixData.rows_r8_17).CliqueFree 8 ∧
+    (Witness.rowGraph 1103 CappedMatrixData.rows_r8_17)ᶜ.CliqueFree 17
+CappedKernelFive.r8_17_exact :
+  (Witness.rowGraph 1103 CappedMatrixData.rows_r8_17).cliqueNum = 7 ∧
+    (Witness.rowGraph 1103 CappedMatrixData.rows_r8_17).indepNum = 16
+CappedKernelFive.r8_17_lower : 1103 < ramsey 8 17
+'CappedKernelMatrix.r8_17_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelQ17.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelRed.r8_17_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelBlue.r8_17_blue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_17_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_17_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_17_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_17_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedRecipeFiles.r8_17_recipe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.q17_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+CappedKernelFive.r8_18_witness :
+  (Witness.rowGraph 1272 CappedMatrixData.rows_r8_18).CliqueFree 8 ∧
+    (Witness.rowGraph 1272 CappedMatrixData.rows_r8_18)ᶜ.CliqueFree 18
+CappedKernelFive.r8_18_exact :
+  (Witness.rowGraph 1272 CappedMatrixData.rows_r8_18).cliqueNum = 7 ∧
+    (Witness.rowGraph 1272 CappedMatrixData.rows_r8_18).indepNum = 17
+CappedKernelFive.r8_18_lower : 1272 < ramsey 8 18
+'CappedKernelMatrix.r8_18_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelQ18.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelRed.r8_18_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelBlue.r8_18_blue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_18_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_18_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_18_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_18_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedRecipeFiles.r8_18_recipe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.q18_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+CappedKernelFive.r8_20_witness :
+  (Witness.rowGraph 1547 CappedMatrixData.rows_r8_20).CliqueFree 8 ∧
+    (Witness.rowGraph 1547 CappedMatrixData.rows_r8_20)ᶜ.CliqueFree 20
+CappedKernelFive.r8_20_exact :
+  (Witness.rowGraph 1547 CappedMatrixData.rows_r8_20).cliqueNum = 7 ∧
+    (Witness.rowGraph 1547 CappedMatrixData.rows_r8_20).indepNum = 19
+CappedKernelFive.r8_20_lower : 1547 < ramsey 8 20
+'CappedKernelMatrix.r8_20_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelQ20.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelRed.r8_20_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelBlue.r8_20_blue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_20_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_20_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_20_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_20_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedRecipeFiles.r8_20_recipe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.q20_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+CappedKernelFive.r8_21_witness :
+  (Witness.rowGraph 1716 CappedMatrixData.rows_r8_21).CliqueFree 8 ∧
+    (Witness.rowGraph 1716 CappedMatrixData.rows_r8_21)ᶜ.CliqueFree 21
+CappedKernelFive.r8_21_exact :
+  (Witness.rowGraph 1716 CappedMatrixData.rows_r8_21).cliqueNum = 7 ∧
+    (Witness.rowGraph 1716 CappedMatrixData.rows_r8_21).indepNum = 20
+CappedKernelFive.r8_21_lower : 1716 < ramsey 8 21
+'CappedKernelMatrix.r8_21_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelQ21.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelRed.r8_21_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelBlue.r8_21_blue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_21_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_21_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_21_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_21_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedRecipeFiles.r8_21_recipe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.q21_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+  OK  0.48 s
+99 axiom reports passed
+Testing rejection of damaged inputs
+  rejected  r8_16 graph6 with one edge flipped
+  rejected  r8_16 recipe with wrong centre
+  rejected  q20 non-injective projection on nonedges
+  rejected  q21 invalid branch instruction
+  rejected  red exclusion with no required edges
+  rejected  chain transition beyond the table
+  OK  9.80 s
+Replaying Capped declarations with leanchecker
+replaying Capped
+replaying Capped.Paper
+replaying Capped.Rules
+replaying Capped.BaseCases
+replaying Capped.Files
+replaying Capped.Criterion
+replaying Capped.Exact
+replaying Capped.Short
+replaying Capped.Five
+replaying Capped.Independence
+replaying Capped.Blue
+replaying Capped.Words
+replaying Capped.ChainExtraction
+replaying Capped.RedIff
+replaying Capped.ExtraBounds
+replaying Capped.BlockExtraction
+replaying Capped.RedPatterns
+replaying Capped.RedReduce
+replaying Capped.Projection
+replaying Capped.Matrix
+replaying Capped.RedLabels
+replaying Capped.RedBlocks
+replaying Capped.RedBase
+replaying Capped.File21
+replaying Capped.File20
+replaying Capped.File18
+replaying Capped.File17
+replaying Capped.File16
+replaying Capped.Edges
+replaying Capped.Quotient
+replaying Capped.MatrixRows
+replaying Capped.Q21
+replaying Capped.Q20
+replaying Capped.Q18
+replaying Capped.Q17
+replaying Capped.Q16
+replaying Capped.OptionCount
+replaying Capped.RedDefs
+replaying Capped.RecipeFiles
+replaying Capped.MatrixData
+replaying Capped.Decode
+replaying Capped.Graph6Unique
+replaying Capped.Search
+replaying Capped.OptionLemmas
+replaying Capped.MaskFinset
+replaying Capped.Chain
+replaying Capped.Recipes
+replaying Capped.Graph6Check
+replaying Capped.Graph6
+replaying Capped.QuotientData
+replaying Capped.Options
+replaying Capped.Graph
+replaying Capped.Graph6Chars
+replaying Capped.Foundation
+replaying Capped.ChainData
+  OK  197.44 s
+Kernel replay passed for all 55 Capped modules
+[56/66] FullMatrix.Chars
+  OK  0.11 s
+[57/66] FullMatrix.Check
+  OK  0.23 s
+[58/66] FullMatrix.Rows
+  OK  0.57 s
+[59/66] FullMatrix.Text
+  OK  0.48 s
+[60/66] FullMatrix.File16
+  OK  46.00 s
+[61/66] FullMatrix.File17
+  OK  61.88 s
+[62/66] FullMatrix.File18
+  OK  83.27 s
+[63/66] FullMatrix.File20
+  OK  128.15 s
+[64/66] FullMatrix.File21
+  OK  163.35 s
+[65/66] FullMatrix.Certificates
+  OK  0.50 s
+[66/66] FullMatrix
+  OK  0.49 s
+Auditing statements and axioms in FullAudit.lean
+CappedKernelFive.all_certificates :
+  CappedKernelFive.Certificate 976 16 191357 CappedRecipes.r8_16 CappedRecipeFiles.digest16 CappedRecipeFiles.file16
+      CappedGraph6.file16 CappedFullMatrix.file16 ∧
+    CappedKernelFive.Certificate 1103 17 243626 CappedRecipes.r8_17 CappedRecipeFiles.digest17 CappedRecipeFiles.file17
+        CappedGraph6.file17 CappedFullMatrix.file17 ∧
+      CappedKernelFive.Certificate 1272 18 313893 CappedRecipes.r8_18 CappedRecipeFiles.digest18
+          CappedRecipeFiles.file18 CappedGraph6.file18 CappedFullMatrix.file18 ∧
+        CappedKernelFive.Certificate 1547 20 452599 CappedRecipes.r8_20 CappedRecipeFiles.digest20
+            CappedRecipeFiles.file20 CappedGraph6.file20 CappedFullMatrix.file20 ∧
+          CappedKernelFive.Certificate 1716 21 545650 CappedRecipes.r8_21 CappedRecipeFiles.digest21
+            CappedRecipeFiles.file21 CappedGraph6.file21 CappedFullMatrix.file21
+CappedKernelFive.Certificate.rules_iff_files {order t edges : ℕ} {r : CappedSemantic.Recipe}
+  {digest json g6 matrix : String} (h : CappedKernelFive.Certificate order t edges r digest json g6 matrix)
+  (G : SimpleGraph (Fin (CappedSemantic.n r))) [dG : DecidableRel G.Adj] :
+  (CappedPaper.Rules (Witness.rowGraph r.b r.baseRows) (CappedTheory.centre r) G ↔ CappedGraph6.encode G = g6) ∧
+    (CappedPaper.Rules (Witness.rowGraph r.b r.baseRows) (CappedTheory.centre r) G ↔ CappedFullMatrix.render G = matrix)
+'CappedKernelFive.Certificate.rules_iff_files' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedFullMatrix.fullCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedFullMatrix.checked_text' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedFullMatrix.render_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.Certificate.properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedFullMatrix.r8_16_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_16_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedFullMatrix.r8_17_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_17_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedFullMatrix.r8_18_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_18_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedFullMatrix.r8_20_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_20_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedFullMatrix.r8_21_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.r8_21_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CappedKernelFive.all_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+  OK  0.46 s
+16 axiom reports passed
+Testing upper triangle and diagonal
+  rejected  r8_16 matrix with altered diagonal
+  rejected  r8_16 matrix with altered upper triangle
+  OK  1.64 s
+Using the toolchain's LeanChecker.lean with a 3 GiB stack
+Replaying FullMatrix declarations with leanchecker
+replaying FullMatrix
+replaying FullMatrix.Certificates
+replaying FullMatrix.File21
+replaying FullMatrix.File20
+replaying FullMatrix.File18
+replaying FullMatrix.File17
+replaying FullMatrix.File16
+replaying FullMatrix.Text
+replaying FullMatrix.Rows
+replaying FullMatrix.Check
+replaying FullMatrix.Chars
+  OK  344.25 s
+Kernel replay passed for all 11 FullMatrix modules
+Maximum child RSS  6735.3 MiB
+PASS  66 modules, 115 axiom checks, 5 Ramsey bounds, 1281.65 s

@@ -1,0 +1,6 @@
+.build/
+.lake/
+__pycache__/
+*.py[cod]
+*.olean
+*.ilean

@@ -13,8 +13,9 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "results" / "capped_lifts"
-SIZES = {16: 46, 17: 52, 18: 60, 20: 73, 21: 81, 22: 89}
+INPUT = ROOT / "results" / "capped_lifts"
+OUT = ROOT / ".build" / "reconstructed"
+SIZES = {16: 46, 17: 52, 18: 60, 20: 73, 21: 81}
 
 
 def graph6(rows: list[bytes]) -> bytes:
@@ -105,15 +106,20 @@ def construct(record: dict, t: int) -> tuple[dict,list[bytes]]:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--from-graph6", type=Path, help="import public .g6 sources once")
-    parser.add_argument("--dest", type=Path, default=OUT)
-    parser.add_argument("t", nargs="*", type=int)
+    parser.add_argument("--dest", type=Path, default=OUT,
+                        help="output directory (default: .build/reconstructed)")
+    parser.add_argument("t", nargs="*", type=int, help="default: 16 17 18 20 21")
     args = parser.parse_args()
+    if any(t not in SIZES for t in args.t):
+        parser.error("this release covers t = 16, 17, 18, 20, 21")
     for t in args.t or SIZES:
         dest = args.dest / f"r8_{t}"
+        info = json.loads((INPUT / f"r8_{t}" / "recipe.json").read_text())
         if args.from_graph6:
             seed = public_seed(t,args.from_graph6)
+            if seed["source_sha256"] != info["source_sha256"]:
+                raise ValueError(f"r8_{t}: source graph6 checksum mismatch")
         else:
-            info = json.loads((OUT / f"r8_{t}" / "recipe.json").read_text())
             seed = {k:info[k] for k in ("base","source_file","source_sha256")}
         meta,rows = construct(seed,t)
         dest.mkdir(parents=True,exist_ok=True)

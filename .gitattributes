@@ -1,0 +1,5 @@
+# The Lean file proofs and SHA256SUMS include final LF bytes.
+* text=auto eol=lf
+*.pdf binary
+*.g6 -text -diff
+*.matrix -text -diff
